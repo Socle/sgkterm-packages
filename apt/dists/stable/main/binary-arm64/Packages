@@ -1,0 +1,76 @@
+Package: sgkterm
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 46952
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.1.0_arm64.deb
+Size: 10904476
+MD5sum: 00a55c25d3336458e0764adbf6142d27
+SHA1: 57c5ef3694fa7e362ff266022414a77915c985fc
+SHA256: aa437022ceb033480caf80e60f8972da160b3b5e857e423d9eb1fd004c6c7533
+SHA512: 755e94e5cfa487d1896e9b647ec419101abfe6dfb33b8d2dea87b4d7cc36993b6c406252769b947f7e5d1529bd9c95979c95147246eb999c7f61c028f9bfe664
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.2.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 46888
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.2.0_arm64.deb
+Size: 10909416
+MD5sum: c04a2da982de86bca424e167c2efeac5
+SHA1: efe007f15e573f9414d7e3309d9190c2b7522e7c
+SHA256: fb3299e02ec09a9ff9d751c4799910901375d37190581f5d535f592b5810a185
+SHA512: 1232fa6c7e8ac83763099be554d3772afe4114cf3563383ca84662022a46375f420049abbcf47b6ed186a6be9ff9d59f9b0a7b51090a0ddb8b11aafa42052e31
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.3.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 46952
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.3.0_arm64.deb
+Size: 10924416
+MD5sum: e8a667803c8763bc76d3e3e8032fe480
+SHA1: 5da054a8cc0aa14bdfa5de2d21d3de0b3f3706fc
+SHA256: 8ec4d2c690568c3e11c7b571d32b99910703ec48fcace6ef7aeaa11b654b1869
+SHA512: 822d9e111262cfabca2573a0c23b467cb54528de88985f14413e6ae4d099053beaf78a8e908a1808553b67c9f30d97fc7beafa5d999b58d4b42068e950d55bd0
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.4.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 47464
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.4.0_arm64.deb
+Size: 11063660
+MD5sum: 280bc059cf1a6adbf8379d2241a464ed
+SHA1: bc3e1ff324cd4e3d524f2bd156a60a1b65b69b72
+SHA256: 03807586d4cdf38be286fea50a75e0c8db7f1107b45eb279c26c170eabe74c92
+SHA512: 10555cd7ceb16d176560b3389dc198ce19d5ea1f64e148d6451face6fbd43208dd3354e8ed7f9067e80c62112c1043558912c493e2c8ce8bf51e15228b7c1bd7
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+

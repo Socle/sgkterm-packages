@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://packages.sgkterm.com/apt
+Suites: stable
+Components: main
+Signed-By: /etc/apt/keyrings/sgkterm.gpg
