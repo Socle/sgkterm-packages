@@ -1,0 +1,152 @@
+Package: sgkterm
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 46952
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.1.0_arm64.deb
+Size: 10904476
+MD5sum: 00a55c25d3336458e0764adbf6142d27
+SHA1: 57c5ef3694fa7e362ff266022414a77915c985fc
+SHA256: aa437022ceb033480caf80e60f8972da160b3b5e857e423d9eb1fd004c6c7533
+SHA512: 755e94e5cfa487d1896e9b647ec419101abfe6dfb33b8d2dea87b4d7cc36993b6c406252769b947f7e5d1529bd9c95979c95147246eb999c7f61c028f9bfe664
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.2.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 46888
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.2.0_arm64.deb
+Size: 10909416
+MD5sum: c04a2da982de86bca424e167c2efeac5
+SHA1: efe007f15e573f9414d7e3309d9190c2b7522e7c
+SHA256: fb3299e02ec09a9ff9d751c4799910901375d37190581f5d535f592b5810a185
+SHA512: 1232fa6c7e8ac83763099be554d3772afe4114cf3563383ca84662022a46375f420049abbcf47b6ed186a6be9ff9d59f9b0a7b51090a0ddb8b11aafa42052e31
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.3.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 46952
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.3.0_arm64.deb
+Size: 10924416
+MD5sum: e8a667803c8763bc76d3e3e8032fe480
+SHA1: 5da054a8cc0aa14bdfa5de2d21d3de0b3f3706fc
+SHA256: 8ec4d2c690568c3e11c7b571d32b99910703ec48fcace6ef7aeaa11b654b1869
+SHA512: 822d9e111262cfabca2573a0c23b467cb54528de88985f14413e6ae4d099053beaf78a8e908a1808553b67c9f30d97fc7beafa5d999b58d4b42068e950d55bd0
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.4.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 47464
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.4.0_arm64.deb
+Size: 11063660
+MD5sum: 280bc059cf1a6adbf8379d2241a464ed
+SHA1: bc3e1ff324cd4e3d524f2bd156a60a1b65b69b72
+SHA256: 03807586d4cdf38be286fea50a75e0c8db7f1107b45eb279c26c170eabe74c92
+SHA512: 10555cd7ceb16d176560b3389dc198ce19d5ea1f64e148d6451face6fbd43208dd3354e8ed7f9067e80c62112c1043558912c493e2c8ce8bf51e15228b7c1bd7
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.5.1
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 47580
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.5.1_arm64.deb
+Size: 11120172
+MD5sum: e14c365b21f82eeb1da37e533692f670
+SHA1: 53a23d95e9ee74741db7664e7d71cc356bc67d0f
+SHA256: ce0b68db16925d8c743f75cd252149d85e146f643282b6f1c59c819c65efcd57
+SHA512: d73cd7e5768595f44f7c9d039d5309540bd50d1a0cd2668c249f5dd9fa559b8e21025260c8d96d100bf8c48fddf7afd8a3f8c6c2dcd78e5ec172bf2b1793e633
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.6.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 47516
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.6.0_arm64.deb
+Size: 11091400
+MD5sum: 448451475e7e8c9754fa556beedf8ce6
+SHA1: 48463f5237224b75a839846bf54c4cfc0092ce20
+SHA256: 1f059e04f7856aacc51644a81f2faec8271a8861b7f575e900dc42cc43195679
+SHA512: 01ac9b6b003f50e241e72e4747e786c007f5550582a69eb26b31b581826b6907e528302d421c627731dd732071875335266c507db88c8a8846d5c87c2eb442e8
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.7.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 51592
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.7.0_arm64.deb
+Size: 12278896
+MD5sum: 8bdaed42262265b677629e969c2d980a
+SHA1: dc213d3d6650345bdfec9c8a5abd8ffbb7cbc411
+SHA256: d1b4276889966a69e107ca2180ccddb9760311f8e8b4cd3ac006f12a22e095a2
+SHA512: 8358326ed61a27deb4e5538061d3e3544eea715e25a941b64e05d38dedeea8a15541fc0721dd5943c107fea4326ba9ebeb6b171ace98044e2cb1813dba94c95f
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: arm64
+Version: 0.8.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 52148
+Depends: libc6 (>= 2.39), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.8.0_arm64.deb
+Size: 12463428
+MD5sum: 3d99c8507c650c362474e9e90e44fec0
+SHA1: aa40d7d9bc81401ff5b7ebf6fc4321893c4131b5
+SHA256: fe6ff75fad0e1ab24955187c207f79e1977f93767560f6005ec0c9efafe5e257
+SHA512: 10ba19cf39d2d3619f2f9f2a73c8c9d05bc83aa81880bfeb34d2330fd288f23b3d12184ab12514f4f97b1cd9d670e4a59109e47f9837a3efe39b01f2677ce3a9
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+

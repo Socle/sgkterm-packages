@@ -1,0 +1,152 @@
+Package: sgkterm
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 53960
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.1.0_amd64.deb
+Size: 12840920
+MD5sum: 64783c9eedae287c823f9bb598bf0c48
+SHA1: 874da1fdbeed8a4e63b89f40336035cc06cb06df
+SHA256: 1a470789fbc6514a8163d60ae6b89a81338125eff5110f8d109fed5d833dfa46
+SHA512: e82ddac3a9ba585c428a52fc393c48a2dff8760f7416b270713f9c116825dedccbde0f93d965e6a4fce17b164addf814e78eddff16fc1757822a95585d31317d
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.2.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 53848
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.2.0_amd64.deb
+Size: 12830356
+MD5sum: e97400b0f659a10aad1e69e787a1928c
+SHA1: 0672b1a869ac2575b828be06807895b38f7f79cc
+SHA256: 740905292ccc6d3c012581577a61408ddfce18a14626f7f5baeecc67178304be
+SHA512: a6701e37230e9c8d3a7cc46b70517b6cfc52906f853c10ae7545057b5af36997b4801d5b4f24bb922e254d7f57a0542a2b993ba40021e42b21524e516e4fccc8
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 53908
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.3.0_amd64.deb
+Size: 12838060
+MD5sum: c0381dd9a26d9a37adce4071a445fbbf
+SHA1: 74364dd18c7ee25713dafa04e7fbe9dd9897ec65
+SHA256: 9c9c0605c4097b77da6eab1e92602f49cf0b9429556c2952436e8592b5b989b4
+SHA512: e8f74b99099a8a59a3f4f59fdb24aee7980ea0a764c1fe090b41a4c1eee152c035f4ff4425244fdd9e6d50813ba82fc579043a13fabcb5782f1fd7c94f95ec1a
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.4.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 54496
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.4.0_amd64.deb
+Size: 12997948
+MD5sum: 572be1ec6fc34da4b98f608826edd2dc
+SHA1: a8502aecb3baa78808c1035eb719bacbb5ca1d06
+SHA256: 47053a6c733eabc9ca452e09a9676dc742f531ce137a69c3b8e2e37600081009
+SHA512: ebf3133350127ecd0b10da6abdea90f3911fdaeaeaf1eb00155b67adf20f17274f8b7f43be5c2452501696ec7772998e23d725386ea1fe55e293c2a88d466598
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.5.1
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 54760
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.5.1_amd64.deb
+Size: 13096020
+MD5sum: 47ad5f3a85e949398216fbbb7f805eb2
+SHA1: 60ce606dfb6f14fab4969775c4633bb1f11cbaaf
+SHA256: ff07d66686454db5a376dbae0082f98bd3380069040c29ab943765c2c61d9cc0
+SHA512: 37a4bdfab6961cab919d2da04c2c17bf73496d49316fc92a054cc7fd06c53f08f2204af70ba6e1199819f9ee6db13b3230cdd2332ed9412fc0021ef8189750ca
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.6.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 54688
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.6.0_amd64.deb
+Size: 13053608
+MD5sum: cf0ddf566004b3d4002e6f083459e0fb
+SHA1: 8f8b3440304166191df38e2fd7a5bc2031f9a315
+SHA256: b885d736a5f4a137fefe19debe79072847fe9354f7943b6b0ae5082bf0a07abc
+SHA512: f0f70fe748b03dc4169e4d773e0a5be0ad79b6b2a8f9a86227a487ceb40c57f1f9dbf5a2d8a59ee6f46cfe8a056594beed63f77c9e8057705348ec3ae65e9d8a
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.7.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 58816
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.7.0_amd64.deb
+Size: 14282968
+MD5sum: 14066c6ff1a3222d5abf60b27d50057f
+SHA1: cabceb1950cde86b5aff4ede879ae90ee919bfe3
+SHA256: 0ce87a236bec07665c8d8a4e0b894831d56b62bd66c127a2b74fe78a8f33c728
+SHA512: bb9df55b105dd1c2aa901bce1890b8b3167c19b4f86920c34141c61724cd6844894c261803f7e96f550c9ebc03d7d3d945a81c64d195d0e713bf66314e7bc793
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
+Package: sgkterm
+Architecture: amd64
+Version: 0.8.0
+Priority: optional
+Section: net
+Maintainer: Soliman <1119471+chosroes@users.noreply.github.com>
+Installed-Size: 59476
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.10+dfsg~alpha1), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), krb5-pkinit
+Recommends: libwayland-client0, libfontconfig1, libnotify-bin
+Filename: pool/main/sgkterm_0.8.0_amd64.deb
+Size: 14442232
+MD5sum: 51c866a9409016b0672b95ae693ac5a1
+SHA1: 32a3aa639b3c919f3603fb4700e00b745353743a
+SHA256: 17e048c7ae9dea16a866c5df81927683f986d1395ca2ba7beeb8d033c6524d59
+SHA512: 52111602964c210de667df88c909a93fbd023d84394b56840fee65795606e43084d60d5463abebea8fa25a77a8d18c6bc1805d62fe4c69a2e08693d756f17345
+Description: SSH client with Kerberos, for many servers
+ SGKterm opens SSH sessions, transfers files over SFTP and manages
+ many servers. Kerberos tickets are used where the servers ask for them.
+
