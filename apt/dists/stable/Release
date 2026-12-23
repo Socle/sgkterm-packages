@@ -1,0 +1,31 @@
+Architectures: amd64 arm64 
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 10:49:10 +0000
+Label: SGKterm
+Origin: SGKterm
+Suite: stable
+MD5Sum:
+ ca5cea7d938923a807cd01bc5b6a2786              145 Release
+ 8fe1c3659e99f01ec41b0f0a861bb38a             9818 main/binary-amd64/Packages
+ 5f518396d760deacbbcbbf3d3b7a8b5e             2418 main/binary-amd64/Packages.gz
+ 3fc90ee6a886b35aca4c7e904878e34d            10068 main/binary-arm64/Packages
+ 2031992ea1e1e025977cf4d0743dfdd8             2422 main/binary-arm64/Packages.gz
+SHA1:
+ f7d739a6febf56062ede842369668c2d463c1e2f              145 Release
+ d17811bdf25f7a1852543ec502df35894a07eb57             9818 main/binary-amd64/Packages
+ b5e3c00931babfbc8ef8ec078764d0e2e88db1d2             2418 main/binary-amd64/Packages.gz
+ c9df868acdbd08ae969a6ecbd007830d995da804            10068 main/binary-arm64/Packages
+ ad5877c4149b057ea18c06409684ad154f30787e             2422 main/binary-arm64/Packages.gz
+SHA256:
+ 2b82c967bc8467ce31aebad9d4429ddc20a8a676260fe678705344824ac4328c              145 Release
+ 8eea0c453ffd689da72859ca8dca58710f8d4be9c1a621fbd2728a72fa78ddf6             9818 main/binary-amd64/Packages
+ 636cd14d060d50a56461398164aedd84f35d4395574d6f50946e27e2ac86a2a3             2418 main/binary-amd64/Packages.gz
+ 9754f4374ecf40996837b2b29330d0ba7402d6f5d860c778a35429a606a299e9            10068 main/binary-arm64/Packages
+ e59314c9f8f1b9849e24e48b6dcbfcd6077c102c2b462c846f8c21286f656043             2422 main/binary-arm64/Packages.gz
+SHA512:
+ 34fa09c38925044d858fcc1244f140aee7d9ebb4d4c2211369186665265967b574b6853f5ee17a77fe699b11753b5a31c9ca1c349fcc70b2fe710b943818df7c              145 Release
+ 559100886a0b08559224db021d34eee13996aba303f5d1c10f625cb12a9847a74b4c88d0170d63efb7aa2e1f340abfd762c9c8c996107efd19317b6f80bc9506             9818 main/binary-amd64/Packages
+ 696ede0382d25675d2e34f942e58c3e9ecb88bc066e2614ed9e2eed28c907d440bedc5416ad4055703a31120c7e21975264f76a2f7b8e7f0965ac0555d2e6f36             2418 main/binary-amd64/Packages.gz
+ f649fda41def3e563236367c07c90a1d4847f21298e44ded30ae2c04627e8b29208010c73c00b5fd91f6948ead216d423b00fe9b78d7c265a652e52002d04f84            10068 main/binary-arm64/Packages
+ 43d274e5a51bada3563c90d043be77eed760346a239c7b0dffdcd42e54f674e3c953ca7071f8f2510d50bd08504c76765782ca8d9d2ea64a8d76d4060b4ad45c             2422 main/binary-arm64/Packages.gz
